@@ -1,5 +1,7 @@
 # Adya Karma
 
+[![CI](https://github.com/pranitha-sai/adya.skydive/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pranitha-sai/adya.skydive/actions/workflows/ci.yml)
+
 Adya Karma is a desktop assistant for controlling your computer by voice or
 text. It can help find controls, type, scroll, and perform other desktop tasks
 with review and confirmation built into the workflow.

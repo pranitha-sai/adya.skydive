@@ -211,7 +211,9 @@ app
         "Timeout waiting for " +
           code +
           " " +
-          (await run("JSON.stringify([mode, said, document.body.innerText])")),
+          (await run(
+            "JSON.stringify([mode, said, document.body.innerText, innerWidth, innerHeight, devicePixelRatio, bar.getBounds()])",
+          )),
       );
     };
     // The environment names a server, so nothing is missing at first. Setup

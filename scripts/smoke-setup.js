@@ -31,9 +31,9 @@ module.exports = async function checkSetup({
     ),
     "Setup must not expose Node or raw IPC",
   );
-  await title("Welcome to Karma");
+  await title("Welcome to Adya Karma");
   assert(await run("document.body.scrollWidth <= innerWidth"));
-  // Opening Opensky again leads back here, not to a bar that can't do much.
+  // Opening Adya Karma again returns here until setup is complete.
   app.emit("second-instance", {}, ["karma"], "", { waylandOnly: false });
   assert(win.isVisible() && !bar.isVisible());
 
