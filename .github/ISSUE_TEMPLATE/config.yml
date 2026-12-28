@@ -1,0 +1,17 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Adya Karma project and roadmap
+    url: https://github.com/pranitha-sai/adya.skydive
+    about: Project overview, source, and current development.
+  - name: Report a vulnerability privately
+    url: https://github.com/pranitha-sai/adya.skydive/security/advisories/new
+    about: Send security concerns directly to the maintainer.
+  - name: Ask a setup or usage question
+    url: https://github.com/pranitha-sai/adya.skydive/discussions
+    about: Find an answer or ask the community for help.
+  - name: Suggest a translation correction
+    url: https://github.com/pranitha-sai/adya.skydive/discussions
+    about: Share a clearer phrase in your own language or volunteer to review a guide.
+  - name: Roadmap and testing opportunities
+    url: https://github.com/pranitha-sai/adya.skydive/blob/main/ROADMAP.md
+    about: Find current priorities and an existing issue to help with.
